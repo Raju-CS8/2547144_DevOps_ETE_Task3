@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NebulaBoard — Colorful DevOps Web Application</title>
+  <title>NebulaBoard â€” Colorful DevOps Web Application</title>
   <style>
     :root {
       --bg-1: #0f172a;
@@ -402,7 +402,7 @@
   <div class="wrapper">
     <div class="topbar">
       <div class="logo">
-        <div class="logo-icon">✦</div>
+        <div class="logo-icon">âœ¦</div>
         <div class="logo-text">NebulaBoard</div>
       </div>
       <div class="controls">
@@ -447,7 +447,7 @@
           <option value="Medium" selected>Medium</option>
           <option value="Low">Low</option>
         </select>
-        <button type="submit" class="add-btn">✨ Launch Item</button>
+        <button type="submit" class="add-btn">âœ¨ Launch Item</button>
       </form>
 
       <div class="filters">
@@ -459,7 +459,7 @@
       <div class="task-list" id="taskList"></div>
     </div>
 
-    <div class="footer">NebulaBoard v1.0 • Node.js + Express + MongoDB + Docker Compose</div>
+    <div class="footer">NebulaBoard v2.0 (Feature Release) â€¢ Node.js + Express + MongoDB + Docker Compose</div>
   </div>
 
   <script>
@@ -520,7 +520,7 @@
 
       const list = document.getElementById("taskList");
       if (!filtered.length) {
-        list.innerHTML = '<div class="empty">Nothing here yet — launch your first item above! 🚀</div>';
+        list.innerHTML = '<div class="empty">Nothing here yet â€” launch your first item above! ðŸš€</div>';
         return;
       }
 
@@ -529,7 +529,7 @@
           (t) => `
           <div class="task-item">
             <div class="task-left">
-              <button class="check-btn ${t.completed ? "done" : ""}" onclick="toggleTask('${t._id}', event)">${t.completed ? "✓" : ""}</button>
+              <button class="check-btn ${t.completed ? "done" : ""}" onclick="toggleTask('${t._id}', event)">${t.completed ? "âœ“" : ""}</button>
               <span class="task-title ${t.completed ? "done" : ""}">${escapeHtml(t.title)}</span>
             </div>
             <span class="prio ${t.priority}">${t.priority}</span>
